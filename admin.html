@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginBox" class="card">
+  <h2>Admin Login</h2>
+  <input type="password" id="password" placeholder="Enter Password">
+  <button onclick="login()" class="btn">Login</button>
+</div>
+
+<div id="panel" class="card" style="display:none;">
+  <h2>Add New Ad</h2>
+
+  <input id="title" placeholder="Ad Title">
+  <textarea id="desc" placeholder="Description"></textarea>
+
+  <select id="category">
+    <option>Vehicle</option>
+    <option>Books</option>
+    <option>Software</option>
+    <option>House</option>
+    <option>Other</option>
+  </select>
+
+  <input type="file" id="image">
+
+  <button onclick="addAd()" class="btn">Publish Ad</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
